@@ -20,6 +20,9 @@ dev = [
     "ruff==0.17.8",
 ]
 
+[project.scripts]
+fx-etl = "fxetl.cli:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
